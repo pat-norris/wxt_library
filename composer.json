@@ -10,7 +10,8 @@
         },
         {
             "type": "composer",
-            "url": "https://drupalwxt.github.io/composer-extdeps/"
+            "url": "https://pat-norris.github.io/composer-extdeps/",
+            "canonical": true
         }
     ],
     "require": {
